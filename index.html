@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas 1 - Menghitung Luas Bangun Datar</title>
+</head>
+<body>
+
+<script>
+
+document.write("<center>");
+document.write("<h1>Menghitung Luas Bangun Datar</h1>");
+document.write("<p>Tugas 1 - JavaScript</p>");
+document.write("<hr width='60%'>");
+document.write("</center>");
+
+/*
+Fungsi untuk menghitung luas persegi panjang
+Rumus: panjang × lebar
+*/
+function luasPersegiPanjang(panjang, lebar){
+    return panjang * lebar;
+}
+
+/*
+Fungsi untuk menghitung luas bujur sangkar
+Rumus: sisi × sisi
+*/
+function luasBujurSangkar(sisi){
+    return sisi * sisi;
+}
+
+/*
+Fungsi untuk menghitung luas segitiga
+Rumus: 1/2 × alas × tinggi
+*/
+function luasSegitiga(alas, tinggi){
+    return 0.5 * alas * tinggi;
+}
+
+
+// Variabel nilai contoh (sudah diganti)
+let panjang = 15;
+let lebar = 7;
+let sisi = 9;
+let alas = 12;
+let tinggi = 5;
+
+
+// Perhitungan
+let hasilPP = luasPersegiPanjang(panjang, lebar);
+let hasilBS = luasBujurSangkar(sisi);
+let hasilSG = luasSegitiga(alas, tinggi);
+
+
+// Tampilan Persegi Panjang
+document.write("<h2>1. Persegi Panjang</h2>");
+document.write("Rumus : panjang × lebar <br>");
+document.write("Contoh : " + panjang + " × " + lebar + "<br>");
+document.write("Hasil Luas = <b>" + hasilPP + "</b>");
+document.write("<hr>");
+
+
+// Tampilan Bujur Sangkar
+document.write("<h2>2. Bujur Sangkar</h2>");
+document.write("Rumus : sisi × sisi <br>");
+document.write("Contoh : " + sisi + " × " + sisi + "<br>");
+document.write("Hasil Luas = <b>" + hasilBS + "</b>");
+document.write("<hr>");
+
+
+// Tampilan Segitiga
+document.write("<h2>3. Segitiga</h2>");
+document.write("Rumus : 1/2 × alas × tinggi <br>");
+document.write("Contoh : 1/2 × " + alas + " × " + tinggi + "<br>");
+document.write("Hasil Luas = <b>" + hasilSG + "</b>");
+
+</script>
+
+</body>
+</html>
